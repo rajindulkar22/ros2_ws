@@ -1,0 +1,9 @@
+# Part 1: The Goal (What we want)
+float32 target_x
+float32 target_y
+---
+# Part 2: The Result (What we get when finished)
+float32 distance_traveled
+---
+# Part 3: The Feedback (Updates while running)
+float32 current_distance_to_target

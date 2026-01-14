@@ -1,0 +1,8 @@
+[console_scripts]
+action_client = my_robot_pkg.action_client:main
+action_server = my_robot_pkg.action_server:main
+frame_listener = my_robot_pkg.frame_listener:main
+robot_node = my_robot_pkg.robot_node:main
+robot_node_2 = my_robot_pkg.robot_node_2:main
+robot_node_3 = my_robot_pkg.robot_node_3:main
+

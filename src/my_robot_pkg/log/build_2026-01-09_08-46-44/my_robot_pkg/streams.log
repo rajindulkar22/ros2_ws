@@ -1,0 +1,70 @@
+[0.485s] Invoking command in '/home/raj/raj_prac_ws/src/my_robot_pkg': PYTHONPATH=/home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/my_robot_pkg build --build-base /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build install --record /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/install.log --single-version-externally-managed install_data
+[0.674s] running egg_info
+[0.675s] creating build/my_robot_pkg/my_robot_pkg.egg-info
+[0.675s] writing build/my_robot_pkg/my_robot_pkg.egg-info/PKG-INFO
+[0.675s] writing dependency_links to build/my_robot_pkg/my_robot_pkg.egg-info/dependency_links.txt
+[0.675s] writing entry points to build/my_robot_pkg/my_robot_pkg.egg-info/entry_points.txt
+[0.675s] writing requirements to build/my_robot_pkg/my_robot_pkg.egg-info/requires.txt
+[0.675s] writing top-level names to build/my_robot_pkg/my_robot_pkg.egg-info/top_level.txt
+[0.675s] writing manifest file 'build/my_robot_pkg/my_robot_pkg.egg-info/SOURCES.txt'
+[0.677s] reading manifest file 'build/my_robot_pkg/my_robot_pkg.egg-info/SOURCES.txt'
+[0.677s] writing manifest file 'build/my_robot_pkg/my_robot_pkg.egg-info/SOURCES.txt'
+[0.677s] running build
+[0.677s] running build_py
+[0.677s] creating /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build
+[0.677s] creating /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib
+[0.677s] creating /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg
+[0.677s] copying my_robot_pkg/__init__.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg
+[0.677s] copying my_robot_pkg/robot_node.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg
+[0.677s] copying my_robot_pkg/robot_node_2.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg
+[0.678s] copying my_robot_pkg/frame_listener.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg
+[0.678s] copying my_robot_pkg/robot_node_3.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg
+[0.678s] copying my_robot_pkg/action_server.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg
+[0.678s] copying my_robot_pkg/action_client.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg
+[0.678s] running install
+[0.678s] running install_lib
+[0.679s] creating /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg
+[0.679s] copying /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg/__init__.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg
+[0.679s] copying /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg/robot_node.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg
+[0.679s] copying /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg/robot_node_2.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg
+[0.679s] copying /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg/frame_listener.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg
+[0.679s] copying /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg/robot_node_3.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg
+[0.679s] copying /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg/action_server.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg
+[0.679s] copying /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build/lib/my_robot_pkg/action_client.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg
+[0.679s] byte-compiling /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg/__init__.py to __init__.cpython-310.pyc
+[0.679s] byte-compiling /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg/robot_node.py to robot_node.cpython-310.pyc
+[0.679s] byte-compiling /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg/robot_node_2.py to robot_node_2.cpython-310.pyc
+[0.680s] byte-compiling /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg/frame_listener.py to frame_listener.cpython-310.pyc
+[0.680s] byte-compiling /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg/robot_node_3.py to robot_node_3.cpython-310.pyc
+[0.680s] byte-compiling /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg/action_server.py to action_server.cpython-310.pyc
+[0.680s] byte-compiling /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg/action_client.py to action_client.cpython-310.pyc
+[0.681s] running install_data
+[0.681s] creating /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/ament_index
+[0.681s] creating /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/ament_index/resource_index
+[0.681s] creating /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/ament_index/resource_index/packages
+[0.681s] copying resource/my_robot_pkg -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/ament_index/resource_index/packages
+[0.681s] copying package.xml -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg
+[0.681s] creating /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/launch
+[0.681s] copying launch/server_with_config.launch.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/launch
+[0.681s] copying launch/robot.launch.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/launch
+[0.681s] copying launch/pub_sub.launch.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/launch
+[0.681s] copying launch/sim.launch.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/launch
+[0.681s] copying launch/display.launch.py -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/launch
+[0.681s] creating /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/urdf
+[0.681s] copying urdf/lidar.xacro -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/urdf
+[0.681s] copying urdf/my_robot.urdf.xacro -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/urdf
+[0.681s] copying urdf/gazebo_control.xacro -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/urdf
+[0.681s] creating /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/config
+[0.681s] copying config/my_world.sdf -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/config
+[0.681s] copying config/my_params.yaml -> /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/share/my_robot_pkg/config
+[0.681s] running install_egg_info
+[0.683s] Copying build/my_robot_pkg/my_robot_pkg.egg-info to /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg-0.0.0-py3.10.egg-info
+[0.683s] running install_scripts
+[0.697s] Installing action_client script to /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/my_robot_pkg
+[0.697s] Installing action_server script to /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/my_robot_pkg
+[0.697s] Installing frame_listener script to /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/my_robot_pkg
+[0.697s] Installing robot_node script to /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/my_robot_pkg
+[0.697s] Installing robot_node_2 script to /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/my_robot_pkg
+[0.697s] Installing robot_node_3 script to /home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/my_robot_pkg
+[0.697s] writing list of installed files to '/home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/install.log'
+[0.713s] Invoked command in '/home/raj/raj_prac_ws/src/my_robot_pkg' returned '0': PYTHONPATH=/home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raj/raj_prac_ws/src/my_robot_pkg/install/my_robot_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/my_robot_pkg build --build-base /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/build install --record /home/raj/raj_prac_ws/src/my_robot_pkg/build/my_robot_pkg/install.log --single-version-externally-managed install_data

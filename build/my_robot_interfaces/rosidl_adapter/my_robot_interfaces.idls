@@ -1,0 +1,3 @@
+/home/raj/raj_prac_ws/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces:msg/TargetCoordinates.idl
+/home/raj/raj_prac_ws/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces:action/MapsRobot.idl
+/home/raj/raj_prac_ws/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces:srv/ResetRobot.idl

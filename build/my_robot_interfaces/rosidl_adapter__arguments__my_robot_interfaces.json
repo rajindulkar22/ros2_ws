@@ -1,0 +1,8 @@
+{
+  "package_name": "my_robot_interfaces",
+  "non_idl_tuples": [
+    "/home/raj/raj_prac_ws/src/my_robot_interfaces:msg/TargetCoordinates.msg",
+    "/home/raj/raj_prac_ws/src/my_robot_interfaces:action/MapsRobot.action",
+    "/home/raj/raj_prac_ws/src/my_robot_interfaces:srv/ResetRobot.srv"
+  ]
+}

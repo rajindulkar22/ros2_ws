@@ -1,0 +1,8 @@
+action/MapsRobot.action
+action/MapsRobot.idl
+msg/TargetCoordinates.idl
+msg/TargetCoordinates.msg
+srv/ResetRobot.idl
+srv/ResetRobot.srv
+srv/ResetRobot_Request.msg
+srv/ResetRobot_Response.msg

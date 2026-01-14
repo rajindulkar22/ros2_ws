@@ -1,0 +1,18 @@
+[console_scripts]
+action_client = my_robot_pkg.action_client:main
+action_server = my_robot_pkg.action_server:main
+camera_node = my_robot_pkg.camera_node:main
+emergy_stop = my_robot_pkg.emergy_stop:main
+frame_listener = my_robot_pkg.frame_listener:main
+fusion_node = my_robot_pkg.fusion_node:main
+lifecycle_turn = my_robot_pkg.lifecycle_turn:main
+multi_threaded_node = my_robot_pkg.multithreading:main
+obstacle_avoidance = my_robot_pkg.obstacle_avoidance:main
+obstacle_avoidance_service = my_robot_pkg.obstacle_avoidance_service:main
+patrol = my_robot_pkg.patrol:main
+robot_node = my_robot_pkg.robot_node:main
+robot_node_2 = my_robot_pkg.robot_node_2:main
+robot_node_3 = my_robot_pkg.robot_node_3:main
+security = my_robot_pkg.security:main
+warehouse_worker = my_robot_pkg.warehouseworker:main
+

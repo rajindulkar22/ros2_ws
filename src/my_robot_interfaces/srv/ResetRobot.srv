@@ -1,0 +1,6 @@
+# Request
+bool force_stop # if true stop the robot what we send the robot
+---
+# Response
+bool success # if true robot reset successfully what the robot sends back
+string status # status of the robot what the robot sends back

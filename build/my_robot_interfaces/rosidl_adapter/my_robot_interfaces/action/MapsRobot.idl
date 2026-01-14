@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from my_robot_interfaces/action/MapsRobot.action
+// generated code does not contain a copyright notice
+
+
+module my_robot_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Part 1: The Goal (What we want)")
+    struct MapsRobot_Goal {
+      float target_x;
+
+      float target_y;
+    };
+    @verbatim (language="comment", text=
+      "Part 2: The Result (What we get when finished)")
+    struct MapsRobot_Result {
+      float distance_traveled;
+    };
+    @verbatim (language="comment", text=
+      "Part 3: The Feedback (Updates while running)")
+    struct MapsRobot_Feedback {
+      float current_distance_to_target;
+    };
+  };
+};

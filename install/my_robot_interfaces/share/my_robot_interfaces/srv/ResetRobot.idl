@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from my_robot_interfaces/srv/ResetRobot.srv
+// generated code does not contain a copyright notice
+
+
+module my_robot_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "Request")
+    struct ResetRobot_Request {
+      @verbatim (language="comment", text=
+        "if true stop the robot what we send the robot")
+      boolean force_stop;
+    };
+    @verbatim (language="comment", text=
+      "Response")
+    struct ResetRobot_Response {
+      @verbatim (language="comment", text=
+        "if true robot reset successfully what the robot sends back")
+      boolean success;
+
+      @verbatim (language="comment", text=
+        "status of the robot what the robot sends back")
+      string status;
+    };
+  };
+};

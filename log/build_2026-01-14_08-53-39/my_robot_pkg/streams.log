@@ -1,0 +1,39 @@
+[0.495s] Invoking command in '/home/raj/raj_prac_ws/src/my_robot_pkg': LD_LIBRARY_PATH=/home/raj/raj_prac_ws/install/my_robot_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.5/lib64:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/raj/raj_prac_ws/build/my_robot_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raj/raj_prac_ws/install/my_robot_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_pkg build --build-base /home/raj/raj_prac_ws/build/my_robot_pkg/build install --record /home/raj/raj_prac_ws/build/my_robot_pkg/install.log --single-version-externally-managed install_data
+[0.682s] running egg_info
+[0.682s] writing ../../build/my_robot_pkg/my_robot_pkg.egg-info/PKG-INFO
+[0.682s] writing dependency_links to ../../build/my_robot_pkg/my_robot_pkg.egg-info/dependency_links.txt
+[0.682s] writing entry points to ../../build/my_robot_pkg/my_robot_pkg.egg-info/entry_points.txt
+[0.683s] writing requirements to ../../build/my_robot_pkg/my_robot_pkg.egg-info/requires.txt
+[0.683s] writing top-level names to ../../build/my_robot_pkg/my_robot_pkg.egg-info/top_level.txt
+[0.684s] reading manifest file '../../build/my_robot_pkg/my_robot_pkg.egg-info/SOURCES.txt'
+[0.685s] writing manifest file '../../build/my_robot_pkg/my_robot_pkg.egg-info/SOURCES.txt'
+[0.685s] running build
+[0.685s] running build_py
+[0.685s] copying my_robot_pkg/warehouseworker.py -> /home/raj/raj_prac_ws/build/my_robot_pkg/build/lib/my_robot_pkg
+[0.685s] running install
+[0.686s] running install_lib
+[0.686s] copying /home/raj/raj_prac_ws/build/my_robot_pkg/build/lib/my_robot_pkg/warehouseworker.py -> /home/raj/raj_prac_ws/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg
+[0.687s] byte-compiling /home/raj/raj_prac_ws/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg/warehouseworker.py to warehouseworker.cpython-310.pyc
+[0.687s] running install_data
+[0.688s] copying config/nav2_params.yaml -> /home/raj/raj_prac_ws/install/my_robot_pkg/share/my_robot_pkg/config
+[0.688s] running install_egg_info
+[0.689s] removing '/home/raj/raj_prac_ws/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[0.689s] Copying ../../build/my_robot_pkg/my_robot_pkg.egg-info to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/python3.10/site-packages/my_robot_pkg-0.0.0-py3.10.egg-info
+[0.690s] running install_scripts
+[0.704s] Installing action_client script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing action_server script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing camera_node script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing emergy_stop script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing frame_listener script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing fusion_node script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing lifecycle_turn script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing obstacle_avoidance script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing obstacle_avoidance_service script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing patrol script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing robot_node script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing robot_node_2 script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.704s] Installing robot_node_3 script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.705s] Installing security script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.705s] Installing warehouse_worker script to /home/raj/raj_prac_ws/install/my_robot_pkg/lib/my_robot_pkg
+[0.705s] writing list of installed files to '/home/raj/raj_prac_ws/build/my_robot_pkg/install.log'
+[0.720s] Invoked command in '/home/raj/raj_prac_ws/src/my_robot_pkg' returned '0': LD_LIBRARY_PATH=/home/raj/raj_prac_ws/install/my_robot_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.5/lib64:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/raj/raj_prac_ws/build/my_robot_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/raj/raj_prac_ws/install/my_robot_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_pkg build --build-base /home/raj/raj_prac_ws/build/my_robot_pkg/build install --record /home/raj/raj_prac_ws/build/my_robot_pkg/install.log --single-version-externally-managed install_data
